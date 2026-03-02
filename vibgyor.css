@@ -1,0 +1,44 @@
+td{
+    height: 250px;
+    width: 100px;
+   
+}
+
+#one
+{
+    background-color: violet;
+}
+
+#two
+{
+    background-color: indigo;
+}                   
+#three
+{
+    background-color: blue;
+}       
+#four
+{
+    background-color: green;
+}   
+#five
+{
+    background-color: yellow;
+}
+#six
+{
+    background-color: orange;
+}
+#seven
+{
+    background-color: red;
+}
+table{
+    margin: auto;
+}
+h1{
+    text-align: center;
+    margin-bottom: 50px;
+    background-color: blanchedalmond ;
+    
+}
